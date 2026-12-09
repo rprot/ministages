@@ -1,0 +1,7 @@
+*.key
+*.pem
+*.crt
+*.pfx
+*.p12
+.env
+.DS_Store
