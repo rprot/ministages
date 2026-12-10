@@ -2,4 +2,4 @@
 
 - Pages web : /var/www/html
 - Config Apache : /etc/apache2/
-- Certificat et clé : sauvegardés hors Git
+- Certificat et clé : /etc/ssl
